@@ -1,0 +1,8 @@
+function TimetableCard ({timetable}) {
+
+    return (
+        <>
+            
+        </>
+    )
+}

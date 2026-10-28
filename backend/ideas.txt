@@ -1,0 +1,93 @@
+Registro e inicio de sesión.
+Página principal con resumen del día.
+
+Horario diario.--------------------↓
+Horario semanal. --------------- empiezo 18/10/26 0:45h
+
+Crear actividades dentro del horario.
+Actividades repetitivas, por ejemplo todos los lunes a las 8:00.
+Hábitos.
+Marcar hábitos como completados.
+Elegir qué días de la semana corresponde hacer cada hábito.
+Hábitos diarios, semanales o personalizados.
+Ver los hábitos pendientes de hoy.
+Rachas de hábitos.
+Mejor racha histórica.
+Porcentaje de cumplimiento de cada hábito.
+Historial de cada hábito.
+Estadísticas semanales.
+Estadísticas mensuales.
+Estadísticas generales.
+Ver qué días de la semana cumples más hábitos.
+Ver qué hábitos abandonas con más frecuencia.
+Objetivos, por ejemplo “ir al gimnasio 20 veces este mes”.
+Calendario mensual.
+Calendario semanal.
+Calendario diario.
+Añadir eventos al calendario.
+Eventos importantes.
+Eventos con hora de inicio y fin.
+Eventos de día completo.
+Eventos repetitivos.
+Diferenciar visualmente tipos de eventos.
+Poder seleccionar un día del calendario y ver todo lo ocurrido ese día.
+Ver en el calendario si un día cumpliste todos, algunos o pocos hábitos.
+Recordatorios.
+Recordatorios asociados a eventos.
+Recordatorios independientes.
+Recordatorios recurrentes.
+Lista de tareas.
+Marcar tareas como completadas.
+Tareas con fecha límite.
+Prioridad de tareas.
+Tareas recurrentes.
+Notas.
+Crear, editar y eliminar notas.
+Buscar notas.
+Fijar notas importantes.
+Asociar notas a una fecha.
+Asociar notas a eventos o tareas.
+Diario personal.
+Escribir una pequeña entrada sobre cómo ha ido el día.
+Valoración del día.
+Poder consultar días anteriores.
+Página de “Hoy” con horario, hábitos, tareas, eventos y recordatorios.
+Página de “Esta semana”.
+Resumen al terminar la semana.
+Comparar esta semana con la anterior.
+Resumen mensual.
+Gráficas sobre hábitos.
+Gráficas sobre productividad.
+Heatmap estilo GitHub mostrando los días en los que has cumplido tus hábitos.
+Sistema de etiquetas.
+Filtrar notas, tareas o eventos mediante etiquetas.
+Buscador general.
+Modo oscuro.
+Personalización del dashboard.
+Elegir qué widgets aparecen en la página principal.
+Ordenar los widgets.
+Perfil de usuario.
+Configuración de zona horaria y formato de fecha.
+Exportar tus datos.
+Importar datos.
+Copias de seguridad.
+Archivado de hábitos que ya no utilizas.
+Archivado de notas o tareas.
+Página con hábitos abandonados/completados.
+Objetivos a largo plazo.
+Dividir objetivos en pequeños pasos.
+Seguimiento del progreso de objetivos.
+Contador de tiempo dedicado a una actividad.
+Sesiones de estudio/programación.
+Cronómetro o Pomodoro.
+Ver cuánto tiempo has dedicado a cada categoría.
+Categorías como programación, gimnasio, estudio, ocio, etc.
+Estadísticas de tiempo por categoría.
+Marcar días especiales, vacaciones o descansos.
+Poder indicar que un hábito no aplica cierto día sin contarlo como fallo.
+Notificaciones dentro de la propia aplicación.
+Bandeja de próximos eventos y recordatorios.
+Página de estadísticas globales.
+Dashboard anual.
+Calendario anual.
+“Year in review” con un resumen de todo el año.
