@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 
 // services
-import { getTimetables } from "../../services/timetables/timetableService";
+import { apiTimetables } from "../../services/timetables/timetableService";
 
 
 function TimetableDetail () {
@@ -12,7 +12,7 @@ function TimetableDetail () {
 
     useEffect(() => {
         async function loadTimetable() {
-            const data = await getTimetables(id);
+            const data = await apiTimetables(id, "GET");
             setTimetable(data);
             
         }
