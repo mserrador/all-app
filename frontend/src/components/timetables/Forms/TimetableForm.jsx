@@ -1,16 +1,17 @@
-// Router
-import { Link } from "react-router-dom"
+function TimetableForm ({onSubmit}) {
 
-function TimetableForm ({setName}) {
 
     const handleSubmit = (event) => {
         event.preventDefault()
 
         const formData = new FormData(event.currentTarget)
         const name = formData.get("timetable_name")
+        
+        let timetable = {
+            name:name
+        }
 
-        setName(name)
-        console.log(name)
+        onSubmit(timetable)
     }
 
     return (
@@ -18,7 +19,7 @@ function TimetableForm ({setName}) {
             <form onSubmit={handleSubmit}>
                 <label name="timetable_name_label">Name of the Timetable: </label>
                 <input type="text" id="timetable_name" name="timetable_name" required/>
-                <Link to="/timetables"><button type="submit">Send</button></Link>
+                <button type="submit">Send</button>
             </form>
         </>
     )

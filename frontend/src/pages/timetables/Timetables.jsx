@@ -15,7 +15,7 @@ function Timetables() {
 
     useEffect(() => {
         async function loadTimetables() {
-            const data = await apiTimetables(null, "GET");
+            const data = await apiTimetables();
             setTimetables(data);
         }
 
