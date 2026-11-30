@@ -1,5 +1,8 @@
+// Hooks
 import { useEffect, useState } from "react";
-import { useParams } from "react-router-dom";
+
+// Router
+import { Link, useParams } from "react-router-dom";
 
 // services
 import { apiTimetables } from "../../services/timetables/timetableService";
@@ -12,7 +15,7 @@ function TimetableDetail () {
 
     useEffect(() => {
         async function loadTimetable() {
-            const data = await apiTimetables(id, "GET");
+            const data = await apiTimetables({id:id});
             setTimetable(data);
             
         }
@@ -21,7 +24,7 @@ function TimetableDetail () {
     }, [])
 
     if (timetable === null) {
-        return ( <h3>Cargando...</h3>)
+        return ( <h3>Loading...</h3>)
     }
 
     console.log(timetable)
@@ -33,21 +36,17 @@ function TimetableDetail () {
         <>
             <h3>Name of the timetable: {timetable.name}</h3>
             <hr />
-            <h4>days:</h4>
+            <h1>HERE GOES THE TIMETABLE</h1>
+            <h4>List of the days</h4>
             <ul>
                 {timetable.days.map(day => (
                     <li key={day.id}>
-                        name: {day.name} <hr /> hours: 
-                            <ul>
-                                {day.hours.map(hour => (
-                                    <li key={hour.id}>
-                                        <p>hour: {hour.hour}, text: {hour.text}</p>
-                                    </li>
-                                ))}
-                            </ul> 
+                        {day.name}
+                        <Link to={`/Days/${day.id}`}><button>Detail</button></Link>
                     </li>
                 ))}
             </ul>
+            <button>Create a day</button>
         </>
     )
 }

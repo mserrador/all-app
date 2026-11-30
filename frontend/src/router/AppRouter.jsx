@@ -19,6 +19,7 @@ function AppRouter() {
                 <Route path="/timetables" element={<Timetables />} />
                 <Route path="/timetables/:id" element={<TimetableDetail />} />
                 <Route path="/tiemtables/create" element={<CreateTimetable/>} />
+                
             </Routes>
         </>
 
