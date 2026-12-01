@@ -7,6 +7,9 @@ import { Link, useParams } from "react-router-dom";
 // services
 import { apiTimetables } from "../../services/timetables/timetableService";
 
+// Components
+import DayList from "../days/DayList";
+
 
 function TimetableDetail () {
 
@@ -27,26 +30,13 @@ function TimetableDetail () {
         return ( <h3>Loading...</h3>)
     }
 
-    console.log(timetable)
-
-    
-    
-
     return (
         <>
             <h3>Name of the timetable: {timetable.name}</h3>
             <hr />
             <h1>HERE GOES THE TIMETABLE</h1>
-            <h4>List of the days</h4>
-            <ul>
-                {timetable.days.map(day => (
-                    <li key={day.id}>
-                        {day.name}
-                        <Link to={`/Days/${day.id}`}><button>Detail</button></Link>
-                    </li>
-                ))}
-            </ul>
-            <button>Create a day</button>
+            <DayList days={timetable.days}/>
+            <button>Add a day</button>
         </>
     )
 }

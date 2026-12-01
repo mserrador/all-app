@@ -1,12 +1,19 @@
 // Router
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 
-function Day(day) { 
+// Componets
+import DayDetail from "../../components/days/DayDetail";
+
+function Day() { 
+
+    const location = useLocation()
+    const day = location.state
 
     return (
         <>
-            <h3>Day: {day.name}</h3>
-            <p>List of hours: </p>    
+            <DayDetail day={day}/>
+            <p>List of hours: </p>
+            <Link>Add an Hour</Link>    
         </>
     )
 }
