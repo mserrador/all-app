@@ -10,7 +10,7 @@ function DayList(days) {
             <ul>
                 {days.days.map(day => (
                     <li key={day.id}>
-                        {day.name}
+                        <p>{day.name}</p>
                         <Link to={`/days/${day.id}`} state={day}>Detail</Link>
                     </li>
                 ))}

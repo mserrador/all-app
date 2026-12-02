@@ -26,7 +26,7 @@ function Timetables() {
         <>
             <h3>Timetables</h3>
             <TimetableList timetables={timetables} />
-            <Link to="/tiemtables/create"><button>Create a Timetable</button></Link>
+            <Link to="/tiemtables/create">Create a Timetable</Link>
         </>
     )
 }

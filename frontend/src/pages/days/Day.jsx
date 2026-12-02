@@ -3,6 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 
 // Componets
 import DayDetail from "../../components/days/DayDetail";
+import HourList from "../../components/hours/HourList";
 
 function Day() { 
 
@@ -12,7 +13,7 @@ function Day() {
     return (
         <>
             <DayDetail day={day}/>
-            <p>List of hours: </p>
+            <HourList hours={day.hours} />
             <Link>Add an Hour</Link>    
         </>
     )
